@@ -1,0 +1,15 @@
+.polygon-controls {
+  margin-top: 10px;
+}
+
+.polygon-button {
+  padding: 6px 12px;
+  font-size: 14px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.polygon-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
